@@ -1,89 +1,96 @@
-<<<<<<< HEAD
+# 📦 StockSphere – Product Inventory Management System
 
-# Telusko Trac - Product Inventory Management
+A comprehensive **Product Inventory Management System** built with **FastAPI backend and React frontend**, providing seamless tracking and management of product inventory. 🚀
 
-A comprehensive product inventory management system built with FastAPI backend and React frontend, providing seamless tracking and management of product inventory.
+## ✨ Features
 
-## Features
+- 🏠 **GET /** – Welcome endpoint
+- 📋 **GET /products/** – Get all products
+- 🔍 **GET /products/{product_id}** – Get a specific product by ID
+- ➕ **POST /products/** – Create a new product
 
-- **GET /**: Welcome endpoint
-- **GET /products/**: Get all products
-- **GET /products/{product_id}**: Get a specific product by ID
-- **POST /products/**: Create a new product
+## ⚙️ Setup
 
-## Setup
+### 1️⃣ Create and activate virtual environment
 
-1. **Create and activate virtual environment:**
-   ```bash
-   python -m venv myenv
-   myenv\Scripts\activate.ps1  # Windows PowerShell
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   pip install fastapi uvicorn
-   ```
-
-3. **Run the application:**
-   ```bash
-   uvicorn main:app --reload
-   ```
-
-4. **Access the API:**
-   - API: http://localhost:8000
-   - Interactive docs: http://localhost:8000/docs
-   - ReDoc: http://localhost:8000/redoc
-
-## Project Structure
-
+```bash
+python -m venv myenv
+myenv\Scripts\activate.ps1  # Windows PowerShell
 ```
+
+### 2️⃣ Install dependencies
+
+```bash
+pip install fastapi uvicorn
+```
+
+### 3️⃣ Run the application
+
+```bash
+uvicorn main:app --reload
+```
+
+### 4️⃣ Access the API
+
+- 🌐 **API:** http://localhost:8000
+- 📚 **Interactive Docs:** http://localhost:8000/docs
+- 📖 **ReDoc:** http://localhost:8000/redoc
+
+## 📁 Project Structure
+
+```text
 stocksphere/
-├── main.py          # FastAPI application with endpoints
-├── models.py        # Pydantic models
-├── .gitignore       # Git ignore file
-└── README.md        # This file
+├── main.py          # 🚀 FastAPI application with endpoints
+├── models.py        # 📋 Pydantic models
+├── .gitignore       # 🚫 Git ignore file
+└── README.md        # 📖 Project documentation
 ```
 
-## API Usage Examples
+## 🔗 API Usage Examples
 
-### Get all products
+### 📋 Get all products
+
 ```bash
 curl http://localhost:8000/products/
 ```
 
-### Get product by ID
+### 🔍 Get product by ID
+
 ```bash
 curl http://localhost:8000/products/1
 ```
 
-### Create a new product
+### ➕ Create a new product
+
 ```bash
 curl -X POST "http://localhost:8000/products/" \
-     -H "Content-Type: application/json" \
-     -d '{
-       "id": 5,
-       "name": "Monitor",
-       "description": "4K monitor",
-       "price": 299.99,
-       "quantity": 15
-     }'
+    -H "Content-Type: application/json" \
+    -d '{
+      "id": 5,
+      "name": "Monitor",
+      "description": "4K monitor",
+      "price": 299.99,
+      "quantity": 15
+    }'
 ```
 
-## Models
+## 📋 Models
 
-### Product
-- `id`: integer
-- `name`: string
-- `description`: string
-- `price`: float
-- `quantity`: integer
+### 🛍️ Product
 
-## Built With
+- 🆔 `id`: Integer
+- 🏷️ `name`: String
+- 📝 `description`: String
+- 💰 `price`: Float
+- 📦 `quantity`: Integer
 
-- [FastAPI](https://fastapi.tiangolo.com/) - Modern, fast web framework for building APIs
-- [Pydantic](https://pydantic-docs.helpmanual.io/) - Data validation using Python type hints
-- [Uvicorn](https://www.uvicorn.org/) - ASGI server implementation
-=======
-# fastapi-products-management
-A full-stack Product Management application built with FastAPI, React.js, and PostgreSQL, featuring REST API integration and database-driven product management.
->>>>>>> cff64014c8091160676d277dd2115beafe6f03f6
+## 🛠️ Built With
+
+- ⚡ [FastAPI](https://fastapi.tiangolo.com/) – Modern, fast web framework for building APIs
+- ✅ [Pydantic](https://docs.pydantic.dev/) – Data validation using Python type hints
+- 🚀 [Uvicorn](https://www.uvicorn.org/) – ASGI server implementation
+- ⚛️ **React** – Frontend library for building user interfaces
+
+---
+
+⭐ **StockSphere – Simplifying Product Inventory Management!** 📦
