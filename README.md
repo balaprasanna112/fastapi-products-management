@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Telusko Trac - Product Inventory Management
 
@@ -82,3 +83,7 @@ curl -X POST "http://localhost:8000/products/" \
 - [FastAPI](https://fastapi.tiangolo.com/) - Modern, fast web framework for building APIs
 - [Pydantic](https://pydantic-docs.helpmanual.io/) - Data validation using Python type hints
 - [Uvicorn](https://www.uvicorn.org/) - ASGI server implementation
+=======
+# fastapi-products-management
+A full-stack Product Management application built with FastAPI, React.js, and PostgreSQL, featuring REST API integration and database-driven product management.
+>>>>>>> cff64014c8091160676d277dd2115beafe6f03f6
